@@ -54,10 +54,6 @@ const playlist = [
 Open your browser.
 
 Go to:
-
-arduino
-Copy
-Edit
 http://localhost/visualizer
 Your visualizer should load and initialize.
 
